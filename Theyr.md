@@ -3,6 +3,24 @@ Twine does not support multiplayer by default. Theyr is an addon that allows mul
 # Webstack.js
 Contains code for syncing up users' gamestates together
 
+## Sockets
+To ensure users' game states are synced, sockets are used to broadcast one player's new game state to all others.
+
+### Routes:
+* difference: the signify a player has set a variable in the game state, will broadcast the difference to all other users
+* fullReset: To fully reset the game for all users
+
+## Shutdown
+Webstack runs additional code whenever the game is shutdown. This is to preserve a backup of the game's state to restore the game to the last played state when restarting.
+
+Runs code from GitApiIO.js on startup, and shutdown.
+
+## GitApiIO.js
+GitApiIO.js takes a github repo url, a github authentication token, a json file name, and a json. It has three methods:
+* setupFileApi: creates a new json file on the repo to store the current game state
+* retrieveFileApi: Retrieves the game state store on the json file in the repo
+* uploadFileApi: updates the game state stored on the repo
+
 # Client.js
 Contains code intended to run in tandem with the webpage produced by Twine
 
@@ -34,3 +52,11 @@ Starts running index.js, uses environment variables and saves game state on gith
 
 ## Local
 Starts running index.js, uses config.json as environment variables, and saves game state on ``loginDiscord/testVars.json``
+
+# SyncToHeroku.js
+Uploads any changes to the code to the Heroku host.
+
+extra params:
+- `n``: the name of the Heroku app
+
+Run as: ``node SyncToHeroku.js Aztec 4 4``
