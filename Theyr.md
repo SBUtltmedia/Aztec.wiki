@@ -19,6 +19,7 @@ Runs code from GitApiIO.js on startup, and shutdown.
 GitApiIO.js takes a github repo url, a github authentication token, a json file name, and a json. It has three methods:
 * setupFileApi: creates a new json file on the repo to store the current game state
 * retrieveFileApi: Retrieves the game state store on the json file in the repo
+    * initVar.json: If the repo does not contain an existing game state, the game state will be pulled from this file instead
 * uploadFileApi: updates the game state stored on the repo
 
 # Client.js
@@ -60,3 +61,7 @@ extra params:
 - `n``: the name of the Heroku app
 
 Run as: ``node SyncToHeroku.js Aztec 4 4``
+
+* TweeGaze.js
+Used to restart twine automatically whenever a file is updated. For testing locally
+
