@@ -17,3 +17,9 @@ The individual data of each player is stored in the ``$users`` object, with thei
 Contains an object mapping game roles to the userId of whoever is playing them
 
 To get user data of a role, you can do: ``$users[$lookup[_roleName]]``
+
+# Macros
+Discord contains macros that act as functions
+
+## Discord ``_name``
+Sends a message to discord channel ``_name``
