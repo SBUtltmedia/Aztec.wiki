@@ -1,7 +1,7 @@
 # Heroku
 The  project is hosted on Heroku
 
-# Environment variables
+## Environment variables
 listed in heroku and config variables, these are needed to set up meta information
 * ``clientId``: The discord server id
 * ``clientSecret``: The discord server secret taken from discord dev mode
@@ -14,6 +14,9 @@ listed in heroku and config variables, these are needed to set up meta informati
 * ``githubUser``: The github username
 * ``githubRepo``: Name of github repo
 * ``appIndex``: which instance of project
+
+## Local Hosting
+If running the project locally, instead of looking through environment variables, the proejc will instead use config/json instead.
 
 # Github
 The Github project branch main stores backup game states everytime the game is closed. 
