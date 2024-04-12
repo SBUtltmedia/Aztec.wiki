@@ -18,6 +18,14 @@ listed in heroku and config variables, these are needed to set up meta informati
 ## Local Hosting
 If running the project locally, instead of looking through environment variables, the proejc will instead use config/json instead.
 
+# SyncToHeroku.js
+Uploads any changes to the code to the Heroku host.
+
+extra params:
+- `n``: the name of the Heroku app
+
+Run as: ``node SyncToHeroku.js Aztec 4 4``
+
 # Github
 The Github project branch main stores backup game states everytime the game is closed. 
 
