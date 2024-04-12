@@ -21,6 +21,9 @@ If running the project locally, instead of looking through environment variables
 # SyncToHeroku.js
 Uploads any changes to the code to the Heroku host.
 
+## Upadting html file
+Heroku will display the Aztec.html file you give it. To make sure the file is up to date, make sure you run npm start, then save the Aztec.twee file and confirm you receive the message: ``Aztec.twee was changed``.
+
 extra params:
 - `n``: the name of the Heroku app
 
