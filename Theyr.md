@@ -54,14 +54,6 @@ Starts running index.js, uses environment variables and saves game state on gith
 ## Local
 Starts running index.js, uses config.json as environment variables, and saves game state on ``loginDiscord/testVars.json``
 
-# SyncToHeroku.js
-Uploads any changes to the code to the Heroku host.
-
-extra params:
-- `n``: the name of the Heroku app
-
-Run as: ``node SyncToHeroku.js Aztec 4 4``
-
 * TweeGaze.js
 Used to restart twine automatically whenever a file is updated. For testing locally
 
