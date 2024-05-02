@@ -16,12 +16,15 @@ listed in heroku and config variables, these are needed to set up meta informati
 * ``appIndex``: which instance of project
 
 ## Local Hosting
-If running the project locally, instead of looking through environment variables, the proejc will instead use config/json instead.
+If running the project locally, instead of looking through environment variables, the project will instead use config.json instead.
 
 # SyncToHeroku.js
 Uploads any changes to the code to the Heroku host.
+1. login to Heroku using heroku login in the terminal
+2. Use the command node SyncToHeroku.js
+    2a. Optional parameteras, a b to determine which instance of discord to setup
 
-## Upadting html file
+## Updating html file
 Heroku will display the Aztec.html file you give it. To make sure the file is up to date, make sure you run npm start, then save the Aztec.twee file and confirm you receive the message: ``Aztec.twee was changed``.
 
 extra params:
