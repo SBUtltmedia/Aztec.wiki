@@ -27,7 +27,7 @@ If the user's role is one of the available ones, they will be assigned the game 
 
 If the user's role is not in the list of available roles, they will instead be brought to the special passage ``:: not seen`` where they will be warned their role is incorrect.
 
-## PassageHeader
+# PassageHeader
 Another inbuilt twine passage that runs all of its code whenever a new passage is started.
 
 ## Control/Home page
@@ -46,6 +46,12 @@ Contains links to control pages, assessible only to those who are considered adm
 
 ## Main game pages
 Show a map and the stats of both the user and their faction.
+
+# PassageDone
+Yet another special Twine page that runs after any passage has been loaded updates the last time a user was online and adds the current page to the user's passage history that lets them review it later in the home page. 
+
+# Passage History
+Passage history is used to remind players of the previous passages they've read through its stored on a seperate stony brook domain usand the data is sent and recieved using ajax.
 
 # Macros
 Discord contains macros that act as functions
